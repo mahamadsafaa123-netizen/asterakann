@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ئەستێرەکانمان</title>
+<meta name="claude:search" content="صفحة هدية ومصالحة بالعربي: تدخل كلمة السر ثم تضغط على عشر نجوم مرتبة على شكل قلب، وكل نجمة تظهر كلاماً لطيفاً. خلفية سماء ليلية ونجوم ذهبية.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--night:#050a24;--dusk:#1d2766;--rose:#8c78c9;--gold:#ffe7a8;--pink:#ff9ecb;--cream:#f7f5ff}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:linear-gradient(var(--night),var(--dusk) 55%,var(--rose)) fixed;color:var(--cream);font-family:Vazirmatn,sans-serif;text-align:center}
+main{max-width:420px;margin:auto;padding:28px 18px 48px}
+h1{font:700 2.6rem Vazirmatn,sans-serif}
+section{transition:opacity .7s,transform .7s}
+.off{display:none}.fade{opacity:0;transform:translateY(14px)}
+#lock{padding-top:18vh}
+p{font-size:1.15rem;line-height:1.8;margin:10px 0}
+input,button{font:700 1.15rem Vazirmatn,sans-serif;border-radius:99px;padding:13px 24px;border:2px solid var(--gold)}
+input{display:block;width:100%;margin:22px 0 14px;background:#ffffff14;color:var(--cream);text-align:center}
+button{background:var(--gold);color:#2a1c48;cursor:pointer}
+button:focus-visible,g:focus-visible,input:focus-visible{outline:3px solid var(--cream);outline-offset:2px}
+.shake{animation:s .4s}@keyframes s{25%{translate:9px}75%{translate:-9px}}
+svg{width:100%;overflow:visible;margin-top:8px}
+g{cursor:pointer;outline-offset:0}
+.star{fill:#8a83a8;opacity:.55;transition:.5s;transform-box:fill-box;transform-origin:center}
+.on .star{fill:var(--gold);opacity:1;transform:scale(1.15);filter:drop-shadow(0 0 7px var(--gold))}
+#heart{fill:#ff4f8200;stroke:var(--pink);stroke-width:2.5;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.2s,fill 1.5s 1.5s}
+.done #heart{stroke-dashoffset:0;fill:#ff4f8240}
+.done .star{fill:var(--pink);filter:drop-shadow(0 0 9px var(--pink))}
+#msg{min-height:4.2em;font-size:1.3rem}
+#end h2{font:700 2.1rem/1.7 Vazirmatn,sans-serif;margin:14px 0}
+#end button{margin:8px 5px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#space{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 15% 25%,#6b3fa055,transparent 45%),radial-gradient(circle at 90% 55%,#2f8fd044,transparent 45%)}
+#space i{position:absolute;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.15}}
+#space .moon{position:absolute;top:7%;left:9%;width:54px;height:54px;border-radius:50%;background:#fff3c9;box-shadow:0 0 30px 8px #fff3c966}
+#space .cloud{position:absolute;width:150vw;height:200px;left:-25vw;filter:blur(18px);background:radial-gradient(ellipse 18% 48% at 18% 65%,#e9deffaa,transparent 100%),radial-gradient(ellipse 22% 60% at 34% 55%,#ffd6ec88,transparent 100%),radial-gradient(ellipse 28% 42% at 55% 75%,#cfe2ffaa,transparent 100%),radial-gradient(ellipse 20% 55% at 80% 65%,#e9deff99,transparent 100%);animation:drift 18s ease-in-out infinite alternate;transition:translate 1.6s ease,opacity 1.6s}
+#space .c1{bottom:-50px}#space .c2{bottom:60px;opacity:.45;animation-duration:27s;animation-direction:alternate-reverse}
+#space .c3{top:14%;opacity:.18;animation-duration:34s}
+@keyframes drift{from{transform:translateX(-10vw)}to{transform:translateX(10vw)}}
+.open .c2{translate:-60vw 80px}.open .c3{translate:60vw -40px}
+section{transition:opacity .8s ease,transform .8s ease,filter .8s ease}
+.fade{transform:translateY(20px) scale(.96);filter:blur(10px)}
+#pw{direction:ltr;backdrop-filter:blur(8px)}
+#pw,button{border-color:#ffffff66}
+button{background:linear-gradient(135deg,#ffd3e8,#c9bcff);box-shadow:0 6px 24px #c9bcff55}
+p,h1,h2{text-shadow:0 2px 12px #050a24cc}
+#c3d{position:absolute;inset:0;width:100%;height:100%}
+#space .moon{background:radial-gradient(circle at 35% 30%,#fffef4,#ffe9a8 55%,#b99a68);animation:bob 7s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translate(8px,14px)}}
+#msg{display:flex;align-items:center;justify-content:center;min-height:6em;margin:18px 0;padding:16px 18px;font-size:1.45rem;font-weight:700;line-height:1.9;color:#fff;background:#0a0f33e6;border:2px solid #ffe7a8;border-radius:22px;box-shadow:0 10px 30px #0008,0 0 18px #ffe7a855;text-shadow:none}
+#msg.pop{animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:perspective(500px) rotateX(55deg) scale(.9)}}
+</style>
+</head>
+<body>
+<div id="space" aria-hidden="true"><canvas id="c3d"></canvas><span class="moon"></span><span class="cloud c3"></span><span class="cloud c2"></span><span class="cloud c1"></span></div>
+<main>
+<section id="lock">
+  <h1>بەس لۆتو</h1>
+  <p>پاسۆردەکەی بنوسە هەتا بکرێتەوە</p>
+  <input id="pw" type="password" autocapitalize="off" autocomplete="off" placeholder="password" aria-label="password ">
+  <button id="open">ئەستێرەکانت ببینە</button>
+  <p id="err" aria-live="polite"></p>
+</section>
+
+<section id="sky" class="off fade">
+  <h1>ئەستێرەکانی سەحەری</h1>
+  <p id="count">0 لە 10</p>
+  <svg id="map" viewBox="0 0 360 310"><polygon id="heart" points="180,75 235,30 310,38 342,115 278,213 180,285 82,213 18,115 50,38 125,30"></polygon></svg>
+  <p id="msg" aria-live="polite">ئەستێرەکی داگرە</p>
+  <div id="end" class="off fade">
+    <h2>ئێستا ئەستێرەکانی خۆت ناسیەوە؟،<br>ئاقرر</h2>
+    <p>ساڵی 2027 هەر لۆمەیە؟</p>
+    <button class="yes">ئا</button><button class="yes">هەر ئاا</button>
+    <p id="yay" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+<script>
+/* ===== غيّر من هنا ===== */
+const PASSWORD = "piu piu";
+const WORDS = [
+ "لە یەکەم ڕۆژی قسەکردنمان ، نەمدەزانی ئەوەندە قشتی",
+ "mrmdmrmrdm , مەجلیسمان خۆشتر دەکا",
+ "ئەمن بریانی و کفتە ، ئەتوو کیندەر و شاورما",
+ "هەتا وەچی تورەش دەبی جوانی",
+ "کۆنکان لەگەر تو خۆشە",
+ "پێکەوە دەخینین یەک دەرەجەش دەینین",
+ "شەڕ و غرورمان خلاس دەبی بەس بەینمان نا",
+ "هیچ کەسەک نابتە ڕێگر هەتا قسەت لەگەر بکەم",
+ "حەز دەکەم یادگاری زیاتر دروست کەین",
+ "ئەگەر کات بگەرێتەوە ، دیسان بە هەریادی دەرێم"
+];
+/* ======================= */
+const $ = id => document.getElementById(id);
+const show = el => { el.classList.remove('off'); setTimeout(() => el.classList.remove('fade'), 30); };
+function unlock(){
+  const clean = s => s.toLowerCase().replace(/\s+/g, '');
+  if (clean($('pw').value) !== clean(PASSWORD)) {
+    $('err').textContent = 'password xhalata , juantr fkr kawa';
+    $('pw').classList.remove('shake'); void $('pw').offsetWidth; $('pw').classList.add('shake');
+    return;
+  }
+  $('pw').blur();
+  $('space').classList.add('open');
+  $('lock').classList.add('fade');
+  setTimeout(() => { $('lock').classList.add('off'); show($('sky')); }, 700);
+}
+$('open').onclick = unlock;
+$('pw').onkeydown = e => { if (e.key === 'Enter') unlock(); };
+
+/* خلفية 3D */
+const cv = $('c3d'), cx = cv.getContext('2d');
+let W, H, mx = 0, my = 0, tx = 0, ty = 0;
+function size(){ const d = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W*d; cv.height = H*d; cx.setTransform(d,0,0,d,0,0); }
+size(); addEventListener('resize', size);
+addEventListener('pointermove', e => { tx = e.clientX/W - .5; ty = e.clientY/H - .5; });
+const stars = Array.from({length:220}, () => ({x:Math.random()*2-1, y:Math.random()*2-1, z:Math.random()}));
+let last = 0;
+function draw(t){
+  const dt = Math.min(t - last, 50); last = t;
+  mx += (tx - mx)*.04; my += (ty - my)*.04;
+  cx.clearRect(0,0,W,H);
+  const ox = W/2 - (mx + Math.sin(t/4000)*.12)*90, oy = H/2 - (my + Math.cos(t/5000)*.1)*90;
+  for (const p of stars) {
+    p.z -= dt*.00007;
+    if (p.z < .05) { p.z = 1; p.x = Math.random()*2-1; p.y = Math.random()*2-1; }
+    const x = ox + p.x/p.z*W*.35, y = oy + p.y/p.z*H*.35;
+    cx.globalAlpha = Math.min(1, (1-p.z)*1.6);
+    cx.fillStyle = '#fff';
+    cx.beginPath(); cx.arc(x, y, (1-p.z)*2.2 + .3, 0, 7); cx.fill();
+  }
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+let lit = 0, next = 0;
+const NS = 'http://www.w3.org/2000/svg';
+$('heart').getAttribute('points').split(' ').forEach((pt, i) => {
+  const [x, y] = pt.split(',');
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('tabindex', 0); g.setAttribute('role', 'button'); g.setAttribute('aria-label', 'نجمة ' + (i + 1));
+  g.innerHTML = `<circle cx="${x}" cy="${y}" r="24" fill="transparent"/><path class="star" transform="translate(${x} ${y})" d="M0-18 4.2-5.8 17.1-5.6 6.8 2.2 10.6 14.6 0 7.2-10.6 14.6-6.8 2.2-17.1-5.6-4.2-5.8Z"/>`;
+  g.onclick = () => {
+    if (!g.classList.contains('on')) {
+      g.classList.add('on'); g.dataset.text = WORDS[next++];
+      $('count').textContent = ++lit + ' لە 10';
+      if (lit === 10) setTimeout(() => { $('map').classList.add('done'); show($('end')); }, 900);
+    }
+    const m = $('msg'); m.textContent = g.dataset.text;
+    m.classList.remove('pop'); void m.offsetWidth; m.classList.add('pop');
+  };
+  g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); g.onclick(); } };
+  $('map').appendChild(g);
+});
+document.querySelectorAll('.yes').forEach(b => b.onclick = () => $('yay').textContent = 'جوانترین دەستپێکی ساڵ❤️');
+</script>
+
+
+</body></html>
